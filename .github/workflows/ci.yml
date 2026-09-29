@@ -27,4 +27,9 @@ jobs:
       - run: cpanm --notest --installdeps --verbose .
       - run: perl Makefile.PL
       - run: make
+      # The author-only tests are no longer test prereqs, so install what
+      # they need explicitly.  They must keep running somewhere.
+      - run: cpanm --notest Test::Perl::Critic Perl::Critic::TooMuchCode Test::Pod Test::Pod::Coverage
       - run: prove -wlvmb t
+        env:
+          AUTHOR_TESTING: 1
