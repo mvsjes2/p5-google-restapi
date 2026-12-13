@@ -35,7 +35,8 @@ requires 'autodie';
 requires 'autovivification';
 
 on configure => sub {
-    requires 'ExtUtils::MakeMaker';
+    requires 'ExtUtils::MakeMaker', '>= 6.48';
+    requires 'Module::Metadata';
 };
 
 on build => sub {

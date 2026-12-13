@@ -1,5 +1,6 @@
 bin/google_restapi_oauth_token_creator
 Changes
+CONTRIBUTING.md
 cpanfile
 lib/Google/RestApi.pm
 lib/Google/RestApi/Auth.pm
@@ -62,6 +63,7 @@ MANIFEST.SKIP
 README.dist.txt
 README.install.txt
 README.md
+SECURITY.md
 t/99_changes.t
 t/bin/fix_drive_exchanges.pl
 t/bin/regenerate_exchanges.sh
