@@ -5,6 +5,7 @@ requires 'File::Slurp';
 requires 'Furl';
 requires 'HTTP::Daemon';
 requires 'Hash::Merge';
+requires 'HTTP::Request';
 requires 'JSON::MaybeXS';
 requires 'LWP::Protocol::https';
 requires 'List::MoreUtils';

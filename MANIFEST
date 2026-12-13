@@ -66,6 +66,7 @@ t/99_changes.t
 t/bin/fix_drive_exchanges.pl
 t/bin/regenerate_exchanges.sh
 t/compile.t
+t/http_request.t
 t/etc/log4perl.conf
 t/etc/log4perl_debug.conf
 t/etc/log4perl_quiet.conf
@@ -135,6 +136,8 @@ t/unit/Test/Google/RestApi/SheetsApi4.pm
 t/unit/Test/Google/RestApi/SheetsApi4.pm.exchanges
 t/unit/Test/Google/RestApi/SheetsApi4/Range.pm
 t/unit/Test/Google/RestApi/SheetsApi4/Range.pm.exchanges
+t/unit/Test/Google/RestApi/SheetsApi4/Range/All.pm
+t/unit/Test/Google/RestApi/SheetsApi4/Range/All.pm.exchanges
 t/unit/Test/Google/RestApi/SheetsApi4/Range/Base.pm
 t/unit/Test/Google/RestApi/SheetsApi4/Range/Cell.pm
 t/unit/Test/Google/RestApi/SheetsApi4/Range/Cell.pm.exchanges

@@ -6,6 +6,7 @@ use Google::RestApi::Setup;
 
 use File::Basename qw( dirname );
 use Furl ();
+use HTTP::Request ();
 use JSON::MaybeXS qw( decode_json encode_json JSON );
 use List::Util ();
 use Module::Load qw( load );

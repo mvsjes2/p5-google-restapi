@@ -22,6 +22,7 @@ WriteMakefile(
       'Furl'                            => 0,
       'HTTP::Daemon'                    => 0,
       'Hash::Merge'                     => 0,
+      'HTTP::Request'                   => 0,
       'JSON::MaybeXS'                   => 0,
       'List::MoreUtils'                 => 0,
       'List::Util'                      => 0,
