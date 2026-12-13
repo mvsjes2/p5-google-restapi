@@ -1,5 +1,19 @@
 Revision history for Perl extension Google::RestApi.
 
+2.2.7 2026-12-13
+        - CPANTS kwalitee fixes, no code changes.
+        - The seven DriveApi3 resource modules (About, Changes, Comment,
+          Drive, Permission, Reply, Revision) were still at version
+          1.1.0, so their packages were indexed at 1.1.0. They now carry
+          the release version like every other module.
+        - Declare the minimum perl (5.24) in META via MIN_PERL_VERSION,
+          so CPAN clients and smokers on older perls skip the install
+          instead of failing it.
+        - List every package and version in META provides.
+        - Add SECURITY.md (how to report a vulnerability privately) and
+          CONTRIBUTING.md (running the tests, recording exchanges
+          against a dedicated test account).
+
 2.2.6 2026-12-13
         - Load HTTP::Request in Google::RestApi, which builds one for
           every api call. It only worked because the OAuth2 client pulls

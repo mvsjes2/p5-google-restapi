@@ -1,6 +1,6 @@
 package Google::RestApi::SheetsApi4::Worksheet;
 
-our $VERSION = '2.2.6';
+our $VERSION = '2.2.7';
 
 use Google::RestApi::Setup;
 
