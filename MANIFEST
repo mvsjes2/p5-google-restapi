@@ -66,13 +66,13 @@ t/99_changes.t
 t/bin/fix_drive_exchanges.pl
 t/bin/regenerate_exchanges.sh
 t/compile.t
-t/http_request.t
 t/etc/log4perl.conf
 t/etc/log4perl_debug.conf
 t/etc/log4perl_quiet.conf
 t/etc/perlcriticrc
 t/etc/rest_config.token
 t/etc/rest_config.yaml
+t/http_request.t
 t/lib/Test/Unit/Setup.pm
 t/lib/Test/Unit/TestBase.pm
 t/lib/Test/Unit/Utils.pm

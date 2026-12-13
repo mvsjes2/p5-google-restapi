@@ -1,5 +1,20 @@
 Revision history for Perl extension Google::RestApi.
 
+2.2.6 2026-12-13
+        - Load HTTP::Request in Google::RestApi, which builds one for
+          every api call. It only worked because the OAuth2 client pulls
+          in LWP first; any other auth object died with "Can't locate
+          object method new via package HTTP::Request". HTTP::Request is
+          now a declared prerequisite, and t/http_request.t checks this
+          in a fresh process where the rest of the suite can't mask it.
+        - Make Range::All (Worksheet::range_all) usable for values. It
+          never set a major dimension, so values() died on a type check;
+          it now takes an optional dim (default row). Its range() returns
+          the quoted worksheet name ('Sheet1') like every other range,
+          and setting values through it no longer dies on the value
+          cache's check for a '!' in the range. New unit tests cover
+          reading by rows and columns and writing through range_all.
+
 2.2.5 2026-09-29
         - Gate the author-only tests (t/perlcritic.t, t/pod.t,
           t/pod-coverage.t, t/99_changes.t) behind AUTHOR_TESTING. They
