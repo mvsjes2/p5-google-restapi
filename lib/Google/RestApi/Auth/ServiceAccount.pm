@@ -75,7 +75,7 @@ Google::RestApi::Auth::ServiceAccount - Service Account support for Google Rest 
 
 =head1 AUTHOR
 
-Robin Murray mvsjes@cpan.org
+Robin Murray nibor.yarrum+cpan@gmail.com
 
 =head1 SEE ALSO
 

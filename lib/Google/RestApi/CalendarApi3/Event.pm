@@ -271,7 +271,7 @@ Returns the parent Calendar object.
 
 =item
 
-Robin Murray mvsjes@cpan.org
+Robin Murray nibor.yarrum+cpan@gmail.com
 
 =back
 

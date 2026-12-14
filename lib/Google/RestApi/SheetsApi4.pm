@@ -1193,7 +1193,7 @@ Clear formatting in the range.
 
 =item
 
-Robin Murray mvsjes@cpan.org
+Robin Murray nibor.yarrum+cpan@gmail.com
 
 =back
 

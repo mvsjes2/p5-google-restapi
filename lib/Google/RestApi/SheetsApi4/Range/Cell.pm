@@ -111,7 +111,7 @@ See the description and synopsis at Google::RestApi::SheetsApi4.
 
 =item
 
-Robin Murray mvsjes@cpan.org
+Robin Murray nibor.yarrum+cpan@gmail.com
 
 =back
 

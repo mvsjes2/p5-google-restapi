@@ -110,7 +110,7 @@ Returns the Spreadsheet object for this iterator.
 
 =item
 
-Robin Murray mvsjes@cpan.org
+Robin Murray nibor.yarrum+cpan@gmail.com
 
 =back
 

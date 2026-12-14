@@ -325,7 +325,7 @@ Returns the underlying L<Google::RestApi> object.
 
 =item
 
-Robin Murray mvsjes@cpan.org
+Robin Murray nibor.yarrum+cpan@gmail.com
 
 =back
 
