@@ -89,8 +89,6 @@ use Readonly;
 use Scalar::Util qw( looks_like_number );
 use Try::Tiny qw( try catch );
 
-use experimental qw( switch );
-
 use aliased 'Google::RestApi::SheetsApi4::Range::Col';
 use aliased 'Google::RestApi::SheetsApi4::Range::Row';
 use aliased 'Google::RestApi::SheetsApi4::Range::Cell';
