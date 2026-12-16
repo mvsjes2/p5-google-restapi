@@ -1,6 +1,6 @@
 Revision history for Perl extension Google::RestApi.
 
-2.2.9 (unreleased)
+2.2.9 2026-12-16
         - Replace the author address mvsjes@cpan.org, which bounces since
           cpan.org email forwarding was shut down, with
           nibor.yarrum+cpan@gmail.com in the POD and Makefile.PL.

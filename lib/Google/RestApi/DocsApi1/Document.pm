@@ -1,6 +1,6 @@
 package Google::RestApi::DocsApi1::Document;
 
-our $VERSION = '2.2.8';
+our $VERSION = '2.2.9';
 
 use Google::RestApi::Setup;
 
